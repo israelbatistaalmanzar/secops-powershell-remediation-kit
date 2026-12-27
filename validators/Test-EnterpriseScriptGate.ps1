@@ -23,7 +23,7 @@
     .\validators\Test-EnterpriseScriptGate.ps1 -Path .\src -FailOnGateError
 
 .NOTES
-    Author: Israel Batista (@Isralman)
+    Author: Israel Batista Almanzar (@israelbatistaalmanzar)
     Runtime: Windows PowerShell 5.1 and PowerShell 7.4+
 #>
 [CmdletBinding()]
