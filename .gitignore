@@ -1,0 +1,19 @@
+# Logs, transcripts, and audit exports
+logs/
+artifacts/
+*.log
+*.transcript.txt
+testResults*.xml
+
+# OS & Editor noise
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+*.bak
+*.tmp
+
+# Local secrets guard
+.env
+*.pfx
+*.cer
+*.key
